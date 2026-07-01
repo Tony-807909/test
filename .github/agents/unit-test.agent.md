@@ -9,6 +9,7 @@ tools:
     "edit",
     "search",
   ]
+target: vscode
 ---
 
 # SST Tracking 單元測試 Agent
